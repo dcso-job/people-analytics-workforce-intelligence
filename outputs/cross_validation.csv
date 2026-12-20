@@ -1,0 +1,4 @@
+model,cv_roc_auc_mean,cv_roc_auc_sd,cv_average_precision_mean
+Logistic regression,0.7796859582865503,0.022163787750762297,0.5659904916904452
+Random forest,0.7649671668197747,0.02152978945458118,0.5349117040138314
+Dummy baseline,0.5,0.0,0.2425

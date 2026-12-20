@@ -1,0 +1,4 @@
+industry,employees,observed_simulated_exits,expected_exits,estimated_exit_rate
+CFD broker,348,77,76.95477714207813,0.22113441707493714
+Forex-focused broker,310,63,70.56833196987301,0.22763978054797745
+iGaming operator,342,102,91.35933662274361,0.26713256322439655

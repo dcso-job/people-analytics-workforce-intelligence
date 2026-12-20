@@ -1,0 +1,21 @@
+column,type,role,definition
+employee_id,string,identifier,Artificial unique employee ID; excluded from model
+snapshot_date,date,metadata,All attributes measured as of 2025-12-31; excluded from model
+industry,category,feature,Primary business archetype; CFD and Forex overlap in real markets but are exclusive fictional labels here
+region,category,audit only,Illustrative operating region; excluded from model to reduce geographic proxy risk and used for descriptive audit
+department,category,feature,Functional department at snapshot
+job_level,category,feature,Associate Specialist Manager or Director
+gender_audit,category,audit only,Simulated self-described category; excluded from model
+age_band_audit,category,audit only,Simulated age bracket; excluded from model
+tenure_years,float,feature,Years employed at snapshot
+work_arrangement,category,feature,Remote Hybrid or On-site
+contract_type,category,feature,Permanent or Fixed-term
+shift_type,category,feature,Standard or Rotating shift pattern
+monthly_overtime_hours,float,feature,Typical monthly overtime hours at snapshot
+annual_base_salary_usd,integer,feature,Simulated annual base pay in nominal USD; excludes bonus and benefits; not market benchmark
+engagement_score,float,feature,Simulated survey score 1–5; blank when missing
+manager_support_score,float,feature,Simulated survey score 1–5; blank when missing
+training_hours_12m,float,feature,Training hours in previous 12 months
+performance_score,float,feature,Simulated performance score 1–5
+years_since_promotion_or_hire,float,feature,Years since last promotion or hire if never promoted
+voluntary_exit_next_12m,integer,target,Simulated voluntary exit during 2026; 1 yes 0 no; no real future outcome

@@ -1,0 +1,16 @@
+PASS: deterministic data, 5,000 unique IDs, 20 documented columns, target validity and intended missingness.
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/_plotting.py:176: FutureWarning: `**kwargs` is deprecated and will be removed in 1.9. Pass all matplotlib arguments to `curve_kwargs` as a dictionary instead.
+  warnings.warn(
+PASS: code cell 1
+PASS: code cell 2
+PASS: code cell 3
+PASS: code cell 4
+PASS: code cell 5
+PASS: code cell 6
+PASS: code cell 7
+PASS: code cell 8
+PASS: code cell 9
+PASS: code cell 10
+PASS: code cell 11
+PASS: code cell 12
+PASS: executed all 12 notebook code cells; verified ten required outputs.

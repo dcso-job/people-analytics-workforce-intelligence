@@ -1,0 +1,9 @@
+feature,standardized_log_odds_coefficient
+engagement_score,-0.5278501025556279
+manager_support_score,-0.36479185384863433
+tenure_years,-0.26867845681047814
+training_hours_12m,-0.19491160794486662
+performance_score,0.009979117848014587
+annual_base_salary_usd,0.09985681974242139
+years_since_promotion_or_hire,0.28735442697356683
+monthly_overtime_hours,0.6080469510415156
