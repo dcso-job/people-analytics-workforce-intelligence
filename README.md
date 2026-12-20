@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="banner.png" alt="People Analytics and Workforce Intelligence" width="100%">
+</p>
+
+
 # Predictive People Analytics and Workforce Intelligence in the Global CFD, Forex and iGaming Industries
 
 **Dickson Channel | HR leadership × Data Science × AI × Business Strategy**
