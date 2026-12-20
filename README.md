@@ -84,26 +84,6 @@ jupyter notebook
 
 Open `notebooks/workforce_intelligence.ipynb`. The smoke test runs the Python code cells sequentially and stores notebook outputs; it is not a full browser/Colab integration test.
 
-### Upload to GitHub (no command line)
-
-1. Create a GitHub account at [github.com/signup](https://github.com/signup).
-2. Create a repository called `people-analytics-workforce-intelligence` (public if ready to showcase; private until reviewed). Suggested description: *Synthetic global workforce analytics and 12-month attrition prediction across CFD, Forex and iGaming archetypes.*
-3. Do not initialize an auto-generated README; this project already has one.
-4. Extract the portfolio ZIP. Upload the **contents** of the `people-analytics-portfolio` directory, including its subdirectories, not the outer ZIP itself. The README should be visible at the repository root. Use GitHub's file upload page; drag files and folders into it. If folder drag-and-drop is not supported in your browser, use GitHub Desktop or the terminal option below.
-5. Enter the commit message `Initial portfolio: synthetic workforce intelligence case study` and commit. Check rendered README, notebook and both data files.
-
-Terminal alternative after creating a blank repository (replace YOUR-USERNAME):
-
-```bash
-git init -b main
-git add .
-git commit -m "Initial portfolio: synthetic workforce intelligence case study"
-git remote add origin https://github.com/YOUR-USERNAME/people-analytics-workforce-intelligence.git
-git push -u origin main
-```
-
-See the official [GitHub upload guide](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository) and [Colab guide](https://developers.google.com/earth-engine/guides/python_install-colab).
-
 ## Responsible use
 
 - No real employee data or source company materials are included.
